@@ -8,11 +8,12 @@
     # kdePackages.kdenlive
     pipewire.jack
     qpwgraph
-    reaper
+    # reaper
     winetricks
     zrythm
   ] ++ [
     pkgs-stable.lmms
+    pkgs-stable.reaper
     pkgs-legacy.wineWowPackages.stable
     pkgs-legacy.yabridge
     pkgs-legacy.yabridgectl
