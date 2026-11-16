@@ -1,4 +1,4 @@
-{ pkgs, pkgs-legacy, pkgs-stable, ... }:
+{ pkgs, pkgs-legacy, pkgs-stable, pkgs-latest, ... }:
 
 {
   # List packages specific to studio
@@ -8,12 +8,11 @@
     # kdePackages.kdenlive
     pipewire.jack
     qpwgraph
-    # reaper
+    reaper
     winetricks
     zrythm
   ] ++ [
     pkgs-stable.lmms
-    pkgs-stable.reaper
     pkgs-legacy.wineWowPackages.stable
     pkgs-legacy.yabridge
     pkgs-legacy.yabridgectl

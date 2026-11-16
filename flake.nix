@@ -18,6 +18,7 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-26.05";
     nixpkgs-legacy.url = "github:NixOS/nixpkgs/nixos-25.11";
+    nixpkgs-latest.url = "github:NixOS/nixpkgs/nixos-unstable"; # for testing latest packages
     # nixpkgs-legacy.url = "github:NixOS/nixpkgs/nixos-23.11";
 
     nixos-hardware = {

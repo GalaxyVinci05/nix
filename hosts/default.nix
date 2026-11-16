@@ -6,6 +6,7 @@
     inherit (inputs) nixpkgs;
     inherit (inputs) nixpkgs-stable;
     inherit (inputs) nixpkgs-legacy;
+    inherit (inputs) nixpkgs-latest;
 
     # Builder function for specialArgs
     mkSpecialArgs = system: {
@@ -18,6 +19,12 @@
       };
 
       pkgs-legacy = import nixpkgs-legacy {
+        inherit system;
+        config.allowUnfree = true;
+        config.nvidia.acceptLicense = true;
+      };
+
+      pkgs-latest = import nixpkgs-latest {
         inherit system;
         config.allowUnfree = true;
         config.nvidia.acceptLicense = true;
