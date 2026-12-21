@@ -16,6 +16,7 @@
     # prismlauncher
     # jdk25_headless
     maven
+    smartmontools
     ydotool
     unityhub
 
